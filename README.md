@@ -6,7 +6,7 @@ A simple vulnerable Flask application.
 This can be used to test out and learn exploitation of common web application vulnerabilities. 
 
 Originally written because I wanted a very simple, single file vulnerable app that I could quickly run up to perform exploitation checks against. 
-
+ 
 At the moment, the following vulnerabilities are present:
 * Python code injection
 * Operating System command injection
